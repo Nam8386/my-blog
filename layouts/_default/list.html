@@ -1,0 +1,38 @@
+{{ define "main" }}
+<section class="posts-section">
+  {{/* Only show the section/title header for list/section/home pages, not for single pages */}}
+  {{ if or .IsHome .IsSection }}
+    <h1 class="section-title">{{ .Title }}</h1>
+  {{ end }}
+
+  <div class="posts-grid">
+    {{ $pages := .Pages }}
+    {{ range $i, $p := $pages }}
+      {{ if eq (mod $i 3) 0 }}
+  <div class="post-row">
+      {{ end }}
+
+      <article class="post-card">
+        <a class="post-link" href="{{ $p.RelPermalink }}">
+          {{ with $p.Params.featured_image }}
+            <div class="post-thumb" style="background-image:url('{{ . | relURL }}');"></div>
+          {{ end }}
+          <div class="post-card-body">
+            <h3 class="post-title">{{ $p.Title }}</h3>
+            <p class="post-excerpt">{{ $p.Summary | plainify }}</p>
+          </div>
+        </a>
+        <div class="post-meta">
+          <span class="post-date">{{ $p.Date.Format "2006-01-02" }}</span>
+          <a class="read-more" href="{{ $p.RelPermalink }}">Đọc tiếp →</a>
+        </div>
+      </article>
+
+      {{ $next := add $i 1 }}
+      {{ if or (eq (mod $next 3) 0) (eq $next (len $pages)) }}
+        </div>
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

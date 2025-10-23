@@ -1,0 +1,28 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ .Title }} | {{ .Site.Title }}</title>
+    {{ if .Description }}
+    <meta name="description" content="{{ .Description }}">
+    {{ end }}
+
+    {{/* RSS autodiscovery */}}
+    <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }} - RSS" href="{{ "index.xml" | relURL }}">
+
+    {{/* Open Graph / Twitter Card defaults */}}
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+    <meta property="og:title" content="{{ .Title }} | {{ .Site.Title }}">
+    <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{{ with .Params.featured_image }}{{ . | absURL }}{{ else }}{{ .Site.Params.og_image | absURL }}{{ end }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="{{ .Site.Params.twitter_site }}">
+    <meta name="twitter:title" content="{{ .Title }} | {{ .Site.Title }}">
+    <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <meta name="twitter:image" content="{{ with .Params.featured_image }}{{ . | absURL }}{{ else }}{{ .Site.Params.og_image | absURL }}{{ end }}">
+
+    <link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
+    {{ partial "favicon.html" . | default "" }}
+    {{ hugo.Generator }}
+</head>

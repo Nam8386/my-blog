@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>
+    {{ partial "head.html" . }}
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Decorative tech icons (left + right) -->
+        <div class="decor-icons">
+            <div class="decor-left">
+                <img src="/images/decor-icons/chip.svg" alt="chip" class="decor-icon decor-chip" />
+                <img src="/images/decor-icons/code.svg" alt="code" class="decor-icon decor-code" />
+            </div>
+            <div class="decor-right">
+                <img src="/images/decor-icons/cloud.svg" alt="cloud" class="decor-icon decor-cloud" />
+            </div>
+        </div>
+        {{ partial "site-header.html" . }}
+        
+        <main class="main-content">
+            {{ block "main" . }}{{ end }}
+        </main>
+        
+        {{ partial "custom-footer.html" . }}
+    </div>
+    
+    {{ partial "site-scripts.html" . }}
+</body>
+</html>

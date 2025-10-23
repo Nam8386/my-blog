@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java OOP | Blog Công Nghệ</title>
+    
+    
+    <script>
+    (function(){
+      try {
+        var v = localStorage.getItem('site-dark-mode');
+        if (v === '1') document.documentElement.classList.add('is-dark-mode');
+      } catch(e){}
+    })();
+    </script>
+
+    <link rel="stylesheet" href="/css/custom.css">
+    
+
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="msapplication-TileColor" content="#2b5797">
+<meta name="theme-color" content="#ffffff">
+
+    <meta name="generator" content="Hugo 0.152.1">
+  </head>
+  
+</head>
+<body>
+    <div class="page-wrapper">
+        
+        <div class="decor-icons">
+            <div class="decor-left">
+                <img src="/images/decor-icons/chip.svg" alt="chip" class="decor-icon decor-chip" />
+                <img src="/images/decor-icons/code.svg" alt="code" class="decor-icon decor-code" />
+            </div>
+            <div class="decor-right">
+                <img src="/images/decor-icons/cloud.svg" alt="cloud" class="decor-icon decor-cloud" />
+            </div>
+        </div>
+        
+
+  <header>
+    <div class="pb3-m pb6-l bg-black">
+      <nav class="site-nav nav-main" role="navigation">
+  <div class="nav-container center">
+    <div class="nav-left">
+      <a href="/" class="site-logo">
+        
+          <span class="site-title">Blog Công Nghệ</span>
+        
+      </a>
+
+      
+        <ul class="nav-menu">
+          
+            <li>
+              <a class="nav-link" href="/" title="Trang chủ page">Trang chủ</a>
+            </li>
+          
+            <li>
+              <a class="nav-link" href="/posts/" title="Bài viết page">Bài viết</a>
+            </li>
+          
+            <li>
+              <a class="nav-link" href="/about/" title="Giới thiệu page">Giới thiệu</a>
+            </li>
+          
+        </ul>
+      
+    </div>
+
+    <div class="nav-right">
+      
+
+
+      <div class="search-area">
+        <input id="site-search" type="search" placeholder="Tìm kiếm bài viết..." aria-label="Search">
+      </div>
+
+      <div class="ananke-socials"></div>
+
+
+      <button id="dark-toggle" aria-label="Toggle dark mode" class="dark-toggle">🌙</button>
+    </div>
+  </div>
+</nav>
+
+      <div class="tc-l pv3 ph3 ph4-ns">
+        <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
+          Java OOP
+        </h1>
+        
+      </div>
+    </div>
+  </header>
+
+
+        
+        <main class="main-content">
+            
+  
+  
+  <article class="flex-l mw8 center ph3 flex-wrap justify-between">
+    <header class="mt4 w-100">
+      <aside class="instapaper_ignoref b helvetica tracked ttu">
+          
+        Posts
+      </aside><div id="sharing" class="mt3 ananke-socials"></div>
+<h1 class="f1 athelas mt3 mb1">Java OOP</h1>
+      
+      <p class="tracked"><strong>Tác giả Blog</strong>
+      </p>
+      
+      
+      
+      <time class="f6 mv4 dib tracked" datetime="2025-09-30T22:55:00+07:00">September 30, 2025</time>
+      
+
+      
+      
+        
+        
+        <span class="f6 mv4 dib tracked"> - 2 minutes read </span>
+        <span class="f6 mv4 dib tracked"> - 219 words </span>
+      
+    </header>
+    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-two-thirds-l"><h1 id="-tóm-tắt-kiến-thức-oop-trong-java">🧠 Tóm tắt kiến thức OOP trong Java</h1>
+<h2 id="1-oop-là-gì">1. OOP là gì?</h2>
+<ul>
+<li>Mô hình lập trình dựa trên đối tượng và lớp.</li>
+<li>Giúp mã nguồn rõ ràng, dễ bảo trì và tái sử dụng.</li>
+</ul>
+<h2 id="2-4-đặc-tính-chính">2. 4 đặc tính chính</h2>
+<table>
+  <thead>
+      <tr>
+          <th>Tính chất</th>
+          <th>Mô tả</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Đóng gói</td>
+          <td>Ẩn dữ liệu, chỉ truy cập qua phương thức</td>
+      </tr>
+      <tr>
+          <td>Kế thừa</td>
+          <td>Lớp con kế thừa thuộc tính từ lớp cha</td>
+      </tr>
+      <tr>
+          <td>Đa hình</td>
+          <td>Một hành vi có nhiều cách thực hiện</td>
+      </tr>
+      <tr>
+          <td>Trừu tượng</td>
+          <td>Định nghĩa hành vi mà không cần triển khai</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="3-ví-dụ-đơn-giản">3. Ví dụ đơn giản</h2>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="ln">1</span><span class="cl"><span class="kd">class</span> <span class="nc">Person</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="ln">2</span><span class="cl"><span class="w">  </span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="ln">3</span><span class="cl"><span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">sayHello</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="ln">4</span><span class="cl"><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&#34;Xin chào &#34;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="ln">5</span><span class="cl"><span class="w">  </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="ln">6</span><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
+</span></span></span></code></pre></div><h2 id="4-interface-vs-abstract-class">4. Interface vs Abstract Class</h2>
+<table>
+  <thead>
+      <tr>
+          <th>So sánh</th>
+          <th>Interface</th>
+          <th>Abstract Class</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Kế thừa</td>
+          <td>Có thể kế thừa nhiều interface</td>
+          <td>Chỉ kế thừa một lớp abstract duy nhất</td>
+      </tr>
+      <tr>
+          <td>Triển khai</td>
+          <td>Không có sẵn (trước Java 8)</td>
+          <td>Có thể có triển khai mặc định</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-ghi-chú-thêm">📌 Ghi chú thêm</h2>
+<ul>
+<li>Interface phù hợp khi bạn muốn định nghĩa một tập hợp hành vi mà nhiều lớp có thể chia sẻ.</li>
+<li>Abstract Class phù hợp khi bạn muốn chia sẻ một phần logic chung và bắt buộc lớp con triển khai phần còn lại.</li>
+<li>Từ Java 8 trở đi, Interface có thể có phương thức mặc định (<code>default method</code>) và phương thức tĩnh (<code>static method</code>).</li>
+</ul>
+<ul class="pa0">
+  
+</ul>
+<div class="mt6 instapaper_ignoref">
+      
+      
+      </div>
+    </div>
+
+    <aside class="w-30-l mt6-l">
+
+
+
+
+</aside>
+
+  </article>
+
+        </main>
+        
+        
+<footer class="custom-footer">
+  <div class="footer-container">
+    
+    
+    <div class="footer-column">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-placeholder">
+            <span class="logo-text">TB</span>
+          </div>
+        </div>
+        <h3 class="brand-name">Blog Công Nghệ</h3>
+      </div>
+      
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📧</span>
+          <span>Email: Leenam.13804.info@gmai.com</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📱</span>
+          <span>Liên hệ: <strong>0904.995.042</strong></span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>Việt Nam</span>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="footer-column">
+      <h4 class="footer-title">Blog</h4>
+      <ul class="footer-links">
+        <li><a href="/posts/">Tất cả bài viết</a></li>
+        <li><a href="/about/">Giới thiệu</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-column">
+      <h4 class="footer-title">Tài nguyên</h4>
+      <ul class="footer-links">
+        <li><a href="/about/">Về tôi</a></li>
+        <li><a href="/contact/">Liên hệ</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-column">
+      <h4 class="footer-title">Kết nối</h4>
+      
+      <div class="social-links">
+        <a href="https://github.com/Nam8386" class="social-link github" title="GitHub">
+          <span class="social-icon">🐙</span>
+          <span class="social-text">GitHub</span>
+        </a>
+        
+        <a href="https://www.facebook.com/SUPPORT.113.FB" class="social-link facebook" title="Facebook">
+          <span class="social-icon">📘</span>
+          <span class="social-text">Facebook</span>
+        </a>
+        
+        <a href="Leenam.13804.info@gmai.com" class="social-link email" title="Email">
+          <span class="social-icon">📧</span>
+          <span class="social-text">Email</span>
+        </a>
+      </div>
+
+      <div class="newsletter">
+        <h5 class="newsletter-title">Đăng ký nhận tin</h5>
+        <p class="newsletter-desc">Nhận thông báo về bài viết mới</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Email của bạn" class="newsletter-input">
+          <button class="newsletter-btn">Đăng ký</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <div class="footer-bottom">
+    <div class="footer-bottom-content">
+      <div class="copyright">
+        <p>&copy; 2025 Blog Công Nghệ Thắng. Tất cả quyền được bảo lưu.</p>
+      </div>
+      <div class="footer-bottom-links">
+        <a href="/privacy/">Chính sách bảo mật</a>
+        <a href="/terms/">Điều khoản sử dụng</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    
+    
+
+
+<script id="search-data" type="application/json">
+[
+  {
+    "title": "\"Java OOP\"",
+    "summary": "\"🧠 Tóm tắt kiến thức OOP trong Java 1. OOP là gì? Mô hình lập trình dựa trên đối tượng và lớp. Giúp mã nguồn rõ ràng, dễ bảo trì và tái sử dụng. 2. 4 đặc tính chính Tính chất Mô tả Đóng gói Ẩn dữ liệu, chỉ truy cập qua phương thức Kế thừa Lớp con kế thừa thuộc tính từ lớp cha Đa hình Một hành vi có nhiều cách thực hiện Trừu tượng Định nghĩa hành vi mà không cần triển khai 3. Ví dụ đơn giản 1class Person { 2 String name; 3 void sayHello() { 4 System.out.println(\\u0026#34;Xin chào \\u0026#34; + name); 5 } 6} 4. Interface vs Abstract Class So sánh Interface Abstract Class Kế thừa Có thể kế thừa nhiều interface Chỉ kế thừa một lớp abstract duy nhất Triển khai Không có sẵn (trước Java 8) Có thể có triển khai mặc định 📌 Ghi chú thêm Interface phù hợp khi bạn muốn định nghĩa một tập hợp hành vi mà nhiều lớp có thể chia sẻ. Abstract Class phù hợp khi bạn muốn chia sẻ một phần logic chung và bắt buộc lớp con triển khai phần còn lại. Từ Java 8 trở đi, Interface có thể có phương thức mặc định (default method) và phương thức tĩnh (static method). \"",
+    "url": "\"/posts/java-oop/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Java Function\"",
+    "summary": "\"📘 Kiến thức đầy đủ về JavaScript Function 🧠 1. Khái niệm Function trong JavaScript Function là một khối mã thực hiện một nhiệm vụ cụ thể. Có thể tái sử dụng, truyền tham số, và trả về giá trị. Là đối tượng bậc nhất trong JavaScript: có thể gán cho biến, truyền làm tham số, hoặc trả về từ hàm khác. 🛠 2. Cách khai báo hàm a. Hàm khai báo (Function Declaration) 1function greet(name) { 2 return `Hello, ${name}!`; 3} b. Hàm biểu thức (Function Expression) 1const greet = function(name) { 2 return `Hello, ${name}!`; 3}; c. Arrow Function (ES6) 1const greet = (name) =\\u0026gt; `Hello, ${name}!`; 📥 3. Truyền tham số và giá trị trả về Hàm có thể nhận tham số đầu vào và trả về giá trị đầu ra bằng return. Nếu không có return, hàm sẽ trả về undefined. 1function sum(a, b) { 2 return a + b; 3} 🔁 4. Hàm Callback và Higher-Order Function a. Callback 1function processUserInput(callback) { 2 const name = \\u0026#34;Trần\\u0026#34;; 3 callback(name); 4} b. Higher-order function 1function multiplier(factor) { 2 return function(x) { 3 return x * factor; 4 }; 5} 6const double = multiplier(2); 🧩 5. Các khái niệm nâng cao Khái niệm Mô tả Scope Phạm vi biến: local vs global Closure Hàm ghi nhớ biến từ phạm vi cha Hoisting Hàm khai báo được \\u0026ldquo;nâng lên\\u0026rdquo; đầu phạm vi Recursion Hàm gọi lại chính nó IIFE Hàm tự gọi ngay khi định nghĩa Currying Chuyển hàm nhiều tham số thành chuỗi hàm một tham số 🧪 6. Ví dụ thực tế a. Tính tổng mảng số 1function sumArray(arr) { 2 return arr.reduce((acc, val) =\\u0026gt; acc + val, 0); 3} b. Sử dụng callback 1function greetUser(name, callback) { 2 callback(`Xin chào ${name}`); 3} 4greetUser(\\u0026#34;Trần\\u0026#34;, console.log); \\n\"",
+    "url": "\"/posts/javascript-fuction/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Java File I/O\"",
+    "summary": "\"📂 Kiến thức đầy đủ về Java File I/O 1. Tổng quan File I/O (Input/Output) trong Java cho phép đọc và ghi dữ liệu từ/đến file. Java cung cấp hai gói chính: java.io: Cung cấp các lớp cơ bản để thao tác với file và stream. java.nio.file: Cung cấp API hiện đại và hiệu quả hơn để xử lý file. 2. Các loại Stream Loại Stream Mô tả Byte Stream Xử lý dữ liệu dạng byte (8-bit), dùng InputStream và OutputStream Character Stream Xử lý dữ liệu dạng ký tự Unicode, dùng Reader và Writer Buffered Stream Tăng hiệu năng bằng cách lưu trữ tạm thời dữ liệu trong bộ đệm 3. Các lớp phổ biến Lớp Mục đích sử dụng File Đại diện cho file hoặc thư mục FileReader Đọc dữ liệu dạng ký tự từ file FileWriter Ghi dữ liệu dạng ký tự vào file FileInputStream Đọc dữ liệu dạng byte từ file FileOutputStream Ghi dữ liệu dạng byte vào file BufferedReader Đọc dữ liệu hiệu quả hơn với bộ đệm BufferedWriter Ghi dữ liệu hiệu quả hơn với bộ đệm Scanner Đọc dữ liệu từ file theo dòng hoặc từ bàn phím Paths, Files Lớp tiện ích từ java.nio.file để thao tác file hiện đại hơn 4. Ví dụ sử dụng 🔹 Tạo và kiểm tra file 1File file = new File(\\u0026#34;data.txt\\u0026#34;); 2if (!file.exists()) { 3 file.createNewFile(); 4} 🔹 Ghi dữ liệu vào file 1FileWriter writer = new FileWriter(\\u0026#34;data.txt\\u0026#34;); 2writer.write(\\u0026#34;Xin chào Java I/O!\\u0026#34;); 3writer.close(); 🔹 Đọc dữ liệu từ file 1BufferedReader reader = new BufferedReader(new FileReader(\\u0026#34;data.txt\\u0026#34;)); 2String line; 3while ((line = reader.readLine()) != null) { 4 System.out.println(line); 5} 6reader.close(); 🔹 Dùng Scanner để đọc file 1Scanner scanner = new Scanner(new File(\\u0026#34;data.txt\\u0026#34;)); 2while (scanner.hasNextLine()) { 3 System.out.println(scanner.nextLine()); 4} 5scanner.close(); 5. Try-with-resources 1try (BufferedReader reader = new BufferedReader(new FileReader(\\u0026#34;data.txt\\u0026#34;))) { 2 String line; 3 while ((line = reader.readLine()) != null) { 4 System.out.println(line); 5 } 6} catch (IOException e) { 7 e.printStackTrace(); 8} Tự động đóng tài nguyên sau khi sử dụng. Giúp tránh lỗi quên close() stream. 6. Lưu ý khi sử dụng File I/O Luôn đóng stream sau khi sử dụng để tránh rò rỉ tài nguyên. Kiểm tra quyền truy cập file để tránh lỗi IOException. Dùng Buffered stream để cải thiện hiệu năng khi đọc/ghi dữ liệu lớn. Ưu tiên try-with-resources để quản lý tài nguyên an toàn. \"",
+    "url": "\"/posts/java-file-io/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Javascript Closures\"",
+    "summary": "\"🔒 Closures trong JavaScript 1. Closures là gì? Closure là một hàm có thể truy cập các biến trong phạm vi của hàm cha, ngay cả khi hàm cha đã kết thúc thực thi. Đây là một đặc điểm mạnh mẽ của JavaScript, giúp ghi nhớ môi trường nơi hàm được tạo ra. 2. Ví dụ đơn giản 1function outer() { 2 let count = 0; 3 return function inner() { 4 count++; 5 console.log(count); 6 }; 7} 8 9const counter = outer(); 10counter(); // 1 11counter(); // 2 Hàm inner() là một closure vì nó truy cập biến count trong outer() dù outer() đã kết thúc. 3. Ứng dụng của Closures trong JavaScript Closures là một khái niệm mạnh mẽ trong JavaScript, giúp bạn viết mã linh hoạt và bảo mật hơn. Dưới đây là các mục đích phổ biến khi sử dụng closures:\\n\"",
+    "url": "\"/posts/javascript-closures/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"JavaScript Array Guide\"",
+    "summary": "\"📦 Kiến thức đầy đủ về Array trong JavaScript 1. Array là gì? Array là một kiểu dữ liệu dùng để lưu trữ danh sách các giá trị trong một biến duy nhất. Các phần tử trong mảng được đánh chỉ số từ 0. Mảng có thể chứa nhiều kiểu dữ liệu khác nhau: số, chuỗi, boolean, object, function\\u0026hellip; 1const fruits = [\\u0026#34;apple\\u0026#34;, \\u0026#34;banana\\u0026#34;, \\u0026#34;cherry\\u0026#34;]; 2. Cách khai báo mảng 1let arr1 = [1, 2, 3]; // Cách phổ biến 2let arr2 = new Array(4, 5, 6); // Dùng constructor 3let arr3 = []; // Mảng rỗng 3. Truy cập và thao tác phần tử Truy cập: arr[index] Thay đổi: arr[index] = newValue Độ dài: arr.length 1let colors = [\\u0026#34;red\\u0026#34;, \\u0026#34;green\\u0026#34;, \\u0026#34;blue\\u0026#34;]; 2console.log(colors[0]); // \\u0026#34;red\\u0026#34; 3colors[1] = \\u0026#34;yellow\\u0026#34;; // Thay \\u0026#34;green\\u0026#34; thành \\u0026#34;yellow\\u0026#34; 4. Các phương thức phổ biến Nhóm chức năng Phương thức Mô tả ngắn gọn Ví dụ đơn giản Thêm/Xóa phần tử push() Thêm phần tử vào cuối mảng arr.push(\\u0026quot;new\\u0026quot;) pop() Xóa phần tử cuối cùng arr.pop() unshift() Thêm phần tử vào đầu mảng arr.unshift(\\u0026quot;first\\u0026quot;) shift() Xóa phần tử đầu tiên arr.shift() Tìm kiếm/Kiểm tra includes() Kiểm tra phần tử có tồn tại arr.includes(\\u0026quot;apple\\u0026quot;) indexOf() Vị trí đầu tiên của phần tử arr.indexOf(\\u0026quot;apple\\u0026quot;) lastIndexOf() Vị trí cuối cùng của phần tử arr.lastIndexOf(\\u0026quot;apple\\u0026quot;) Biến đổi mảng map() Tạo mảng mới từ mảng cũ arr.map(x =\\u0026gt; x * 2) filter() Lọc phần tử theo điều kiện arr.filter(x =\\u0026gt; x \\u0026gt; 10) reduce() Tính toán giá trị duy nhất từ mảng arr.reduce((a, b) =\\u0026gt; a + b) Sắp xếp/Đảo ngược sort() Sắp xếp mảng arr.sort() reverse() Đảo ngược thứ tự phần tử arr.reverse() Kết hợp/Cắt mảng concat() Nối mảng arr1.concat(arr2) slice() Cắt mảng (không thay đổi mảng gốc) arr.slice(1, 3) splice() Xóa/chèn phần tử (thay đổi mảng gốc) arr.splice(2, 1) 5. Lưu ý khi sử dụng Array trong JavaScript JavaScript Array là một object đặc biệt, không phải kiểu dữ liệu nguyên thủy. Khi dùng sort(), hãy cẩn thận vì nó sắp xếp theo chuỗi Unicode mặc định. Để sắp xếp số, cần truyền hàm so sánh. 1[10, 2, 5].sort(); // Kết quả: [10, 2, 5] (sai) 2[10, 2, 5].sort((a, b) =\\u0026gt; a - b); // Kết quả: [2, 5, 10] \"",
+    "url": "\"/posts/javascript-array-guide/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Javascript Closures Purpose\"",
+    "summary": "\"🔒 Closures trong JavaScript 1. Closures là gì? Closure là một hàm có thể truy cập các biến trong phạm vi của hàm cha, ngay cả khi hàm cha đã kết thúc thực thi. Đây là một đặc điểm mạnh mẽ của JavaScript, giúp ghi nhớ môi trường nơi hàm được tạo ra. 2. Mục đích sử dụng Closures Mục đích Mô tả Tạo biến private Giúp bảo vệ dữ liệu khỏi bị truy cập trực tiếp từ bên ngoài Ghi nhớ trạng thái Lưu trữ giá trị giữa các lần gọi hàm Callback \\u0026amp; async Dùng trong xử lý bất đồng bộ như setTimeout, fetch, Promise Module pattern Tổ chức mã theo kiểu đóng gói, dễ bảo trì 3. Ví dụ minh họa cho từng mục đích 🔹 Tạo biến private 1function createCounter() { 2 let count = 0; 3 return { 4 increment: () =\\u0026gt; ++count, 5 getCount: () =\\u0026gt; count 6 }; 7} 8 9const counter = createCounter(); 10console.log(counter.increment()); // 1 11console.log(counter.getCount()); // 1 🔹 Ghi nhớ trạng thái 1function remember(message) { 2 return function() { 3 console.log(\\u0026#34;Bạn đã nói: \\u0026#34; + message); 4 }; 5} 6 7const say = remember(\\u0026#34;Closures rất hữu ích!\\u0026#34;); 8say(); // Bạn đã nói: Closures rất hữu ích! 🔹 Callback \\u0026amp; async 1function delayedGreeting(name) { 2 setTimeout(function() { 3 console.log(\\u0026#34;Xin chào, \\u0026#34; + name); 4 }, 1000); 5} 6 7delayedGreeting(\\u0026#34;Trần\\u0026#34;); // Sau 1 giây: Xin chào, Trần` 🔹 Module pattern 1const UserModule = (function() { 2 let username = \\u0026#34;Trần\\u0026#34;; 3 4 function getUsername() { 5 return username; 6 } 7 8 return { 9 getUsername 10 }; 11})(); 12 13console.log(UserModule.getUsername()); // Trần 4. Lưu ý khi sử dụng Closures Closures có thể gây rò rỉ bộ nhớ nếu giữ tham chiếu đến biến không cần thiết. Dễ gây hiểu nhầm về phạm vi biến nếu không nắm rõ cách hoạt động của scope. Closures hoạt động tốt với let và const hơn là var trong vòng lặp. \"",
+    "url": "\"/posts/javascript-closures-purpose/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Spring Boot Guide\"",
+    "summary": "\"🚀 Hướng dẫn đầy đủ về Spring Boot 1. Spring Boot là gì? Spring Boot là một phần mở rộng của Spring Framework, giúp xây dựng ứng dụng Java nhanh chóng và dễ dàng. Mục tiêu chính: Giảm cấu hình thủ công Tích hợp dễ dàng với các công nghệ khác Hỗ trợ phát triển microservices Spring Boot cung cấp embedded server (Tomcat, Jetty\\u0026hellip;) nên không cần triển khai WAR lên server ngoài. 2. Tính năng nổi bật Tính năng Mô tả Auto Configuration Tự động cấu hình dựa trên thư viện có trong classpath Embedded Server Tích hợp sẵn Tomcat/Jetty/Undertow để chạy ứng dụng trực tiếp Starter Dependencies Gói phụ thuộc được đóng gói sẵn theo chức năng (web, JPA, security…) Actuator Cung cấp endpoint giám sát ứng dụng (health, metrics, info…) Spring Initializr Công cụ tạo project Spring Boot nhanh chóng qua giao diện web 3. Cấu trúc project Spring Boot src/ └── main/ ├── java/ │ └── com.example.demo/ │ └── DemoApplication.java └── resources/ ├── application.properties ├── static/ └── templates/\\n\"",
+    "url": "\"/posts/spring-boot-guide/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Java Enum Guide\"",
+    "summary": "\"🧭 Kiến thức đầy đủ về Enum trong Java 1. Enum là gì? Enum (viết tắt của enumeration) là một kiểu dữ liệu đặc biệt trong Java, dùng để định nghĩa tập hợp các hằng số cố định. Được giới thiệu từ Java 5, Enum giúp mã nguồn rõ ràng, an toàn kiểu và dễ bảo trì hơn. 2. Cách khai báo Enum 1public enum Day { 2 SUNDAY, MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY 3} 3. Sử dụng Enum 1Day today = Day.MONDAY; 2System.out.println(today); // MONDAY 🔹 Dùng trong switch-case 1switch (today) { 2 case MONDAY: 3 System.out.println(\\u0026#34;Đầu tuần rồi!\\u0026#34;); 4 break; 5 case FRIDAY: 6 System.out.println(\\u0026#34;Cuối tuần tới!\\u0026#34;); 7 break; 8} 4. Enum nâng cao 🔹 Enum với constructor và phương thức 1public enum Season { 2 SPRING(\\u0026#34;Xuân\\u0026#34;), SUMMER(\\u0026#34;Hạ\\u0026#34;), FALL(\\u0026#34;Thu\\u0026#34;), WINTER(\\u0026#34;Đông\\u0026#34;); 3 4 private String vietnameseName; 5 6 Season(String name) { 7 this.vietnameseName = name; 8 } 9 10 public String getVietnameseName() { 11 return vietnameseName; 12 } 13} 14 15System.out.println(Season.SPRING.getVietnameseName()); // Xuân 5. Duyệt qua các phần tử Enum 1for (Season s : Season.values()) { 2 System.out.println(s + \\u0026#34; - \\u0026#34; + s.getVietnameseName()); 3} 6. So sánh Enum Enum có thể so sánh bằng == vì chúng là singleton. Có thể dùng .ordinal() để lấy vị trí của phần tử. 1System.out.println(Day.MONDAY.ordinal()); // 1 2System.out.println(Day.MONDAY == Day.SUNDAY); // false 7. Lưu ý khi dùng Enum Enum không thể kế thừa lớp khác nhưng có thể triển khai interface. Enum có thể chứa fields, methods, constructors như một class bình thường. Không nên dùng == để so sánh tên chuỗi, hãy dùng .name() hoặc .toString(). \"",
+    "url": "\"/posts/java-enum-guide/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  },
+  {
+    "title": "\"Java Thread Guide\"",
+    "summary": "\"🧵 Kiến thức đầy đủ về Thread trong Java 1. Thread là gì? Thread (luồng) là đơn vị nhỏ nhất của một tiến trình có thể thực thi độc lập. Java hỗ trợ đa luồng (multithreading) giúp thực hiện nhiều tác vụ đồng thời. Mỗi chương trình Java đều có ít nhất một luồng chính (main thread). 2. Cách tạo Thread 🔹 Kế thừa lớp Thread 1class MyThread extends Thread { 2 public void run() { 3 System.out.println(\\u0026#34;Luồng đang chạy...\\u0026#34;); 4 } 5} 6 7MyThread t = new MyThread(); 8t.start(); // KHÔNG dùng t.run() 🔹 Triển khai Runnable 1class MyRunnable implements Runnable { 2 public void run() { 3 System.out.println(\\u0026#34;Luồng đang chạy...\\u0026#34;); 4 } 5} 6 7Thread t = new Thread(new MyRunnable()); 8t.start(); 3. Vòng đời của một Thread Trạng thái Mô tả New Đã tạo nhưng chưa gọi start() Runnable Đã gọi start(), sẵn sàng chạy Running Đang thực thi Blocked/Waiting Đang chờ tài nguyên hoặc tín hiệu từ luồng khác Terminated Đã hoàn thành hoặc bị hủy 4. Các phương thức quan trọng Phương thức Mô tả start() Bắt đầu luồng, chuyển từ trạng thái New sang Runnable run() Logic thực thi của luồng, được gọi nội bộ khi start() sleep(ms) Tạm dừng luồng trong thời gian nhất định (tính bằng mili giây) join() Chờ luồng khác hoàn thành trước khi tiếp tục interrupt() Ngắt luồng đang chờ hoặc đang ngủ setPriority() Thiết lập mức ưu tiên cho luồng (giá trị từ 1 đến 10) isAlive() Kiểm tra xem luồng còn hoạt động hay đã kết thúc 5. Lưu ý khi sử dụng Thread Luôn dùng start() để chạy luồng, không gọi trực tiếp run(). Tránh truy cập đồng thời vào tài nguyên chung mà không đồng bộ (synchronized). Nên dùng ExecutorService hoặc ThreadPool để quản lý luồng hiệu quả hơn. \"",
+    "url": "\"/posts/java-thread-guide/\"",
+    "date": "\"2025-09-30\"",
+    "tags": "null"
+  }]
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js"></script>
+<script src="/js/search.js"></script>
+<script src="/js/dark-mode.js"></script>
+
+
+</body>
+</html>

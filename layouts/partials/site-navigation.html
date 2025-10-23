@@ -1,0 +1,35 @@
+<nav class="site-nav nav-main" role="navigation">
+  <div class="nav-container center">
+    <div class="nav-left">
+      <a href="{{ .Site.Home.RelPermalink }}" class="site-logo">
+        {{ with .Site.Params.site_logo }}
+          <img src="{{ urls.RelURL . }}" alt="{{ $.Site.Title }}" />
+        {{ else }}
+          <span class="site-title">{{ .Site.Title }}</span>
+        {{ end }}
+      </a>
+
+      {{ if .Site.Menus.main }}
+        <ul class="nav-menu">
+          {{ range .Site.Menus.main }}
+            <li>
+              <a class="nav-link" href="{{ .URL }}" title="{{ lang.Translate "pageTitle" . }}">{{ .Name }}</a>
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
+    </div>
+
+    <div class="nav-right">
+      {{ partials.Include "i18nlist.html" . }}
+
+      <div class="search-area">
+        <input id="site-search" type="search" placeholder="Tìm kiếm bài viết..." aria-label="Search">
+      </div>
+
+      {{ partials.IncludeCached "social/follow.html" . }}
+
+      <button id="dark-toggle" aria-label="Toggle dark mode" class="dark-toggle">🌙</button>
+    </div>
+  </div>
+</nav>

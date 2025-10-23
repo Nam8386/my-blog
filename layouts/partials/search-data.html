@@ -1,0 +1,17 @@
+{{/* JSON index for client-side search. Only include pages of type "posts" */}}
+<script id="search-data" type="application/json">
+[
+{{- $pages := where .Site.RegularPages "Type" "posts" -}}
+{{- range $i, $p := $pages -}}
+  {{- if $i }},{{ end }}
+  {
+    "title": {{ $p.Title | jsonify }},
+    "summary": {{ $p.Summary | plainify | jsonify }},
+    "url": {{ $p.RelPermalink | jsonify }},
+    "date": {{ $p.Date.Format "2006-01-02" | jsonify }},
+    "tags": {{ $p.Params.tags | jsonify }}
+  }
+{{- end -}}
+]
+</script>
+{{/* Generates a JSON array of site posts for client-side search */}}

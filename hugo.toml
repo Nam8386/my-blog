@@ -1,0 +1,58 @@
+baseURL = 'https://your-blog-domain.com/'
+languageCode = 'vi'
+title = 'Blog Công Nghệ'
+theme = 'ananke'
+
+[params]
+  # Thông tin blog
+  description = "Blog chia sẻ kiến thức về lập trình và công nghệ"
+  author = "Tác giả Blog"
+  
+  # Social / SEO defaults
+  twitter_site = "@your_twitter"
+  og_image = "/images/og-default.png"
+  
+  # Cài đặt hiển thị
+  show_reading_time = true
+  show_post_navigation = true
+  show_breadcrumbs = true
+  show_code_copy = true
+  
+  # Mạng xã hội
+  github = "https://github.com/yourusername"
+  facebook = "https://facebook.com/yourusername"
+  
+  # SEO
+  favicon = "/favicon.ico"
+  
+  # Tùy chỉnh giao diện
+  color_scheme = "light" # light, dark, auto
+  
+  # Custom CSS
+  custom_css = ["css/custom.css"]
+  
+[menu]
+  [[menu.main]]
+    name = "Trang chủ"
+    url = "/"
+    weight = 10
+  
+  [[menu.main]]
+    name = "Bài viết"
+    url = "/posts/"
+    weight = 20
+  
+  [[menu.main]]
+    name = "Giới thiệu"
+    url = "/about/"
+    weight = 30
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "github"
+    lineNos = true
+    lineNumbersInTable = false
+    noClasses = false

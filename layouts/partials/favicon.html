@@ -1,0 +1,7 @@
+{{/* Minimal favicon partial to satisfy theme calls. Place your favicon files in static/ */}}
+{{ $base := "/" }}
+<link rel="icon" type="image/png" href="{{ (print $base "favicon.png") | relURL }}">
+<link rel="shortcut icon" href="{{ (print $base "favicon.ico") | relURL }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ (print $base "apple-touch-icon.png") | relURL }}">
+<meta name="msapplication-TileColor" content="#2b5797">
+<meta name="theme-color" content="#ffffff">
